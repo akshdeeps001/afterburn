@@ -1,6 +1,8 @@
 # Afterburn
 
-![The red Vortex GT boosting through Neon Harbor at night](docs/cover.jpg)
+**[Play Afterburn in your browser ↗](https://afterburn-racing.vercel.app/)** · [Controls](#controls) · [Run locally](#run-locally)
+
+[![The red Vortex GT boosting through Neon Harbor at night](docs/cover.jpg)](https://afterburn-racing.vercel.app/)
 
 Afterburn is a single-player 3D racing game for the browser. Race five rivals across 20.6 km of point-to-point roads, chase your best time, or spend a run trying to fly through every sky ring.
 
