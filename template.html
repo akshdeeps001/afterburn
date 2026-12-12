@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>Afterburn · Rocket Racing</title>
+<meta name="description" content="Race five rivals, launch off ramps and flip through sky rings on five courses. Play Afterburn in your browser with a keyboard or touch controls.">
+<meta property="og:title" content="Afterburn · Rocket Racing">
+<meta property="og:description" content="Race from Azure Coast to Midnight Pass. Five courses, three cars and a pair of rocket engines.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<!-- SOCIAL -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23080b12'/%3E%3Cpath fill='%23e0ff32' d='M3 24l4-10h5L8 24zm7 0 6-15h5l-6 15zm7 0 8-20h5l-8 20z'/%3E%3C/svg%3E">
+<style>/*STYLE*/</style>
+</head>
+<body>
+<main>
+<canvas id="view" aria-label="3D driving view"></canvas>
+<div id="fx"></div>
+<div id="menu" hidden>
+  <header>
+    <div class="logo"><span class="mark"><i></i><i></i><i></i></span>AFTERBURN</div>
+    <nav>
+      <button data-tab="race" class="selected">Race</button>
+      <button data-tab="garage">Garage</button>
+      <button data-tab="records">Records</button>
+    </nav>
+    <div class="utility">
+      <button id="audio" aria-label="Toggle sound" title="Sound · M" data-icon="volume"></button>
+      <button id="fullscreen" aria-label="Fullscreen" title="Fullscreen · F" data-icon="full"></button>
+      <button id="settings" aria-label="Settings" title="Settings" data-icon="settings"></button>
+    </div>
+  </header>
+  <section id="raceTab">
+    <div id="headline" class="headline">
+      <div class="eyebrow"><span class="rule"></span><span id="course">COURSE 01</span><span class="faded">/ 05</span></div>
+      <h1 id="title"></h1>
+      <div class="facts">
+        <span id="distance"></span><i></i>
+        <span id="difficulty"></span>
+      </div>
+    </div>
+    <div class="startGrid">
+      <div id="tracks"></div>
+      <div class="launch">
+        <div class="mode"><button data-icon="left" id="prev" aria-label="Previous race mode"></button><button id="mode"></button><button data-icon="right" id="next" aria-label="Next race mode"></button></div>
+        <button id="start" class="primary"><span>Start race</span><span data-icon="arrows"></span></button>
+      </div>
+    </div>
+  </section>
+  <section id="garageTab" hidden>
+   <div id="orbit"></div>
+   <div class="headline">
+     <div class="eyebrow"><span class="rule"></span><span id="carNo"></span></div>
+     <h1 id="carTitle"></h1>
+     <div id="paint"></div>
+     <span id="colorName"></span>
+   </div>
+   <div class="startGrid"><div id="cars"></div><button id="saveCar" class="primary"><span>Equip car</span><span data-icon="check"></span></button></div>
+  </section>
+  <section id="recordsTab" hidden>
+    <div class="eyebrow"><span class="rule"></span>Personal bests</div>
+    <h2>Records</h2>
+    <div id="times"></div>
+  </section>
+  <footer>
+   <div id="commands"></div>
+   <button id="help"><span data-icon="gamepad"></span> Controls</button>
+  </footer>
+</div>
+<div id="hud" hidden>
+ <div id="progress"><div id="done"></div></div>
+ <div id="ranking"><div id="rank"></div><div id="position"></div></div>
+ <div id="timePanel"><span id="time"></span><button id="pause" data-icon="pause" aria-label="Pause"></button></div>
+ <div id="center"><div id="alert"></div><div id="notice"></div></div>
+ <div id="minimap"><canvas width="380" height="420" id="map"></canvas><div id="remaining"></div></div>
+ <div id="dashboard">
+   <div id="speedLine"><span id="speed">000</span><span class="unit">km/h</span></div>
+   <div id="power"><div id="fill"></div></div>
+   <div class="boostLabel"><span data-icon="bolt"></span>Boost <b id="fuel">100</b></div>
+ </div>
+ <div id="hints"></div>
+ <div id="touch">
+   <div class="pad"><button data-key="KeyA" data-icon="left" aria-label="Left"></button><button data-key="KeyD" data-icon="right" aria-label="Right"></button></div>
+   <div class="pedals">
+    <button data-key="KeyX">Drift</button><button data-key="Space">Jump</button><button data-key="ShiftLeft">Boost</button>
+    <button data-key="KeyS" data-icon="down" aria-label="Brake"></button><button data-key="KeyW" data-icon="up" aria-label="Accelerate"></button>
+   </div>
+ </div>
+</div>
+<div id="shade" hidden>
+ <section class="dialog">
+   <div class="eyebrow" id="subtitle"></div>
+   <h2 id="dialogTitle"></h2>
+   <div id="details"></div>
+   <div id="actions"></div>
+ </section>
+</div>
+<div id="loading">
+ <div class="logo"><span class="mark"><i></i><i></i><i></i></span>AFTERBURN</div>
+ <div class="boot"></div><p id="status">Preparing the grid</p>
+</div>
+</main>
+<script>/*GAME*/</script>
+</body></html>
